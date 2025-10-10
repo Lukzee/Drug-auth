@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:padding="20dp"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#fff">
+    <LinearLayout
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <com.google.android.material.card.MaterialCardView
+            android:id="@+id/statusCard"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            app:cardCornerRadius="10dp"
+            app:cardElevation="4dp"
+            app:cardBackgroundColor="#fff">
+
+            <TextView
+                android:id="@+id/tvStatus"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="16dp"
+                android:text="Authenticating..."
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:textColor="#000"
+                android:gravity="center" />
+        </com.google.android.material.card.MaterialCardView>
+
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:cardCornerRadius="10dp"
+            app:cardElevation="4dp"
+            app:cardBackgroundColor="#fff">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="16dp">
+
+                <TextView
+                    android:id="@+id/tvName"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Drug Name"
+                    android:textStyle="bold"
+                    android:textSize="20sp"
+                    android:textColor="#000"
+                    android:layout_marginBottom="8dp" />
+
+                <TextView
+                    android:id="@+id/tvNafdac"
+                    style="@style/DetailText" />
+
+                <TextView
+                    android:id="@+id/tvComposition"
+                    style="@style/DetailText" />
+
+                <TextView
+                    android:id="@+id/tvDosage"
+                    style="@style/DetailText" />
+
+                <TextView
+                    android:id="@+id/tvApplicant"
+                    style="@style/DetailText" />
+
+                <TextView
+                    android:id="@+id/tvManufacturer"
+                    style="@style/DetailText" />
+
+                <TextView
+                    android:id="@+id/tvApproval"
+                    style="@style/DetailText" />
+
+                <TextView
+                    android:id="@+id/tvExpiry"
+                    style="@style/DetailText" />
+
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <Button
+            android:id="@+id/btnBack"
+            android:text="Back"
+            android:layout_marginTop="20dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textSize="16sp"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#D97706"
+            android:layout_marginVertical="16dp"
+            android:paddingVertical="12dp"
+            android:fontFamily="sans-serif-medium"
+            app:icon="@drawable/ic_arrow_back"
+            app:iconGravity="textStart"
+            android:background="@drawable/rounded_button_orange"/>
+
+    </LinearLayout>
+</ScrollView>
